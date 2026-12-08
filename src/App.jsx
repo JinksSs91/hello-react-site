@@ -149,6 +149,7 @@ const soldInstagramProductSlugs = [
   'orange-telephone-1984-lamp',
   'p-170-military-telephone-lamp',
   'blue-telephone-lamp',
+  'blue-retro-telephone-lamp',
   'pink-classic-telephone-lamp',
   'pink-jewel-first-edition-lamp',
 ]
@@ -1692,7 +1693,15 @@ const soldInstagramProducts = [
   },
   {
     slug: 'blue-telephone-lamp', category: 'retro-telephones', imagePrefix: 'blue-telephone-lamp',
-    images: ['/images/products/blue-telephone-lamp-01.jpg', '/images/products/blue-telephone-lamp-02.jpg', '/images/products/blue-telephone-lamp-03.jpg'],
+    titleBg: 'Син винтидж телефон-лампа', titleEn: 'Blue Vintage Telephone Lamp',
+    summaryBg: 'Син ретро телефон, преобразен в лампа с Edison крушка и спокойна топла светлина.',
+    summaryEn: 'A blue retro telephone transformed into a lamp with an Edison bulb and calm warm light.',
+    descriptionBg: ['Син винтидж телефон, преобразен в оригинално осветление, което комбинира носталгия и модерен уют.', 'Топлата Edison светлина и меките сенки създават спокойна атмосфера за вечерно четене, нощно шкафче, офис или акцент в хола.'],
+    descriptionEn: ['A blue vintage telephone transformed into original lighting that combines nostalgia with modern comfort.', 'The warm Edison light and soft shadows create a calm atmosphere for evening reading, a bedside table, office, or living-room accent.'],
+  },
+  {
+    slug: 'blue-retro-telephone-lamp', category: 'retro-telephones', imagePrefix: 'blue-retro-telephone-lamp',
+    images: ['/images/products/blue-retro-telephone-lamp-01.jpg', '/images/products/blue-retro-telephone-lamp-02.jpg', '/images/products/blue-retro-telephone-lamp-03.jpg'],
     titleBg: 'Син ретро телефон-лампа', titleEn: 'Blue Retro Telephone Lamp',
     summaryBg: 'Син ретро телефон с въртяща се шайба и класическа слушалка, ръчно преобразен в уникална дизайнерска лампа.',
     summaryEn: 'A blue retro telephone with a rotary dial and classic handset, handmade into a unique designer lamp.',

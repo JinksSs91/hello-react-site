@@ -16,7 +16,7 @@ const soldInstagramProductSlugs = [
   'smena-8m-camera-lamp', 'praktica-mtl5-camera-lamp', 'zenit-122-victory-camera-lamp',
   'zenit-legend-camera-lamp', 'zorki-4-camera-lamp', 'yantar-desk-clock-lamp',
   'telephone-switchboard-lamp', 'weathered-vintage-camera-lamp', 'smena-2-retro-camera-lamp',
-  'orange-telephone-1984-lamp', 'p-170-military-telephone-lamp', 'blue-telephone-lamp',
+  'orange-telephone-1984-lamp', 'p-170-military-telephone-lamp', 'blue-telephone-lamp', 'blue-retro-telephone-lamp',
   'pink-classic-telephone-lamp', 'pink-jewel-first-edition-lamp',
 ]
 
@@ -348,7 +348,8 @@ const soldInstagramProductSeo = [
   ['smena-2-retro-camera-lamp', 'Ретро фотоапарат „Смена-2“', 'Retro Smena-2 Camera Lamp', 'Handmade vintage camera lamp'],
   ['orange-telephone-1984-lamp', 'Оранжев телефон от 1984 г.', 'Orange 1984 Telephone Lamp', 'Handmade vintage telephone lamp'],
   ['p-170-military-telephone-lamp', 'Военен телефон П-170', 'P-170 Military Telephone Lamp', 'Handmade vintage telephone lamp'],
-  ['blue-telephone-lamp', 'Син ретро телефон-лампа', 'Blue Retro Telephone Lamp', 'Handmade vintage telephone lamp'],
+  ['blue-telephone-lamp', 'Син винтидж телефон-лампа', 'Blue Vintage Telephone Lamp', 'Handmade vintage telephone lamp'],
+  ['blue-retro-telephone-lamp', 'Син ретро телефон-лампа', 'Blue Retro Telephone Lamp', 'Handmade vintage telephone lamp'],
   ['pink-classic-telephone-lamp', 'Розов класически телефон-лампа', 'Classic Pink Telephone Lamp', 'Handmade vintage telephone lamp'],
   ['pink-jewel-first-edition-lamp', 'Розова лампа-бижу — първа изработка', 'Pink Jewel Telephone Lamp — First Piece', 'Handmade vintage telephone lamp'],
 ]
