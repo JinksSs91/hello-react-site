@@ -24,6 +24,11 @@ import mayakClockLamp04 from './assets/products/mayak-desk-clock-lamp-04.jpg'
 import bgDnesLogo from './assets/media/bgdnes.png'
 import regNewsLogo from './assets/media/regnews.png'
 import homeWhitePhone from './assets/home/home-white-phone.jpg'
+import yantarClockLamp01 from './assets/products/yantar-clock-lamp-01.jpg'
+import yantarClockLamp02 from './assets/products/yantar-clock-lamp-02.jpg'
+import yantarClockLamp03 from './assets/products/yantar-clock-lamp-03.jpg'
+import yantarClockLamp04 from './assets/products/yantar-clock-lamp-04.jpg'
+import yantarClockLamp05 from './assets/products/yantar-clock-lamp-05.jpg'
 import './App.css'
 
 const instagramUrl = 'https://www.instagram.com/our.vintage.lights/'
@@ -149,6 +154,10 @@ const soldInstagramProductSlugs = [
 ]
 
 const productRoutes = {
+  'yantar-clock-lamp': {
+    bg: '/lamps/yantar-clock-lamp',
+    en: '/en/lamps/yantar-clock-lamp',
+  },
   'retro-telephone-lamp': {
     bg: '/lamps/retro-telephone-lamp',
     en: '/en/lamps/retro-telephone-lamp',
@@ -1098,6 +1107,38 @@ const zenitCameraLamp = createInstagramProduct({
   featuresEn: ['Handmade', 'Original Zenit camera', 'Vintage flash base', 'LED Edison bulb'],
 })
 
+const yantarClockLamp = createInstagramProduct({
+  slug: 'yantar-clock-lamp',
+  category: 'clocks',
+  titleBg: 'Часовник-лампа „Янтарь“',
+  titleEn: 'Yantar Clock Lamp',
+  summaryBg: 'Красив винтидж часовник „Янтарь“ (Yantar), получил нов живот като уникална ръчно изработена дизайнерска лампа.',
+  summaryEn: 'A beautiful vintage Yantar clock given a new life as a unique, handmade designer lamp.',
+  images: [yantarClockLamp01, yantarClockLamp02, yantarClockLamp03, yantarClockLamp04, yantarClockLamp05],
+  descriptionBg: [
+    '✨ ПРОДАВА СЕ ✨ Часовник-лампа „Янтарь“ ✨',
+    'Един красив винтидж часовник „Янтарь“ (Yantar), получил нов живот като уникална ръчно изработена дизайнерска лампа.',
+    'Производството на марката започва през 1964 г. Заводът произвежда настолни, стенни и други домашни часовници. Името „Янтарь“ означава „кехлибар“ на руски. Марката е характерна за съветската часовникарска индустрия.',
+    'Създаден в традициите на съветското часовникарство, този часовник впечатлява с изящните си златисти орнаменти, декоративни червени акценти и класически циферблат с римски цифри.',
+    'Днес неговата история продължава по различен начин – като източник на топла светлина и неповторима атмосфера.',
+    '✨ Оригинален винтидж часовник „Янтарь“ · ✨ Ръчно преобразен в дизайнерска лампа · ✨ Богата декоративна орнаментика · ✨ Декоративна Edison крушка · ✨ Уникална комбинация от ретро стил и функционален дизайн',
+    'Перфектен акцент за интериори с характер, любители на антикварни предмети и ценители на нестандартния дизайн.',
+    'Не просто лампа, а част от историята, която продължава да живее. ❤️',
+  ],
+  descriptionEn: [
+    '✨ FOR SALE ✨ Yantar Clock Lamp ✨',
+    'A beautiful vintage Yantar clock given a new life as a unique, handmade designer lamp.',
+    'Production of the brand began in 1964. The factory produced table, wall, and other household clocks. “Yantar” means “amber” in Russian, and the brand is characteristic of the Soviet clockmaking industry.',
+    'Created in the traditions of Soviet clockmaking, this clock stands out with its elegant gold-tone ornaments, decorative red accents, and classic Roman-numeral dial.',
+    'Today, its story continues in a different way—as a source of warm light and a unique atmosphere.',
+    '✨ Original vintage Yantar clock · ✨ Handmade into a designer lamp · ✨ Rich decorative ornamentation · ✨ Decorative Edison bulb · ✨ A unique blend of retro style and functional design',
+    'A perfect accent for distinctive interiors, antique lovers, and admirers of unconventional design.',
+    'More than a lamp—a piece of history that continues to live. ❤️',
+  ],
+  featuresBg: ['Винтидж часовник „Янтарь“', 'Орнаментиран златист корпус', 'Декоративна Edison крушка', 'Топла светлина'],
+  featuresEn: ['Vintage Yantar clock', 'Ornate gold-tone case', 'Decorative Edison bulb', 'Warm light'],
+})
+
 const tulaModel1SewingMachineLamp = createInstagramProduct({
   slug: 'tula-model-1-sewing-machine-lamp',
   category: 'sewing-machines',
@@ -1345,6 +1386,7 @@ const weimarQuartzClockLamp = createInstagramProduct({
 })
 
 const availableProducts = [
+  yantarClockLamp,
   createInstagramProduct({
     slug: 'red-telephone-shade-lamp',
     category: 'retro-telephones',
@@ -1393,6 +1435,7 @@ const availableProducts = [
     'yellow-telephone-lamp-1988': 80,
     'black-white-telephone-lamp': 110,
     'red-ta-900-telephone-lamp-second-edition': 120,
+    'yantar-clock-lamp': 120,
   }[product.slug],
 }))
 
@@ -1687,6 +1730,9 @@ const soldInstagramProducts = [
 )
 
 const soldProducts = [
+  { ...zenitCameraLamp, status: 'sold' },
+  { ...phoneLamp, status: 'sold' },
+  { ...redTa900SecondEditionLamp, status: 'sold' },
   { ...quartz5CameraLamp, status: 'sold' },
   { ...pink1980sTelephoneLamp, status: 'sold' },
   { ...orangeTelephoneLamp, status: 'sold' },

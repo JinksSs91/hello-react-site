@@ -41,6 +41,7 @@ const localizedRoutes = {
     bg: '/lamps/retro-telephone-lamp',
     en: '/en/lamps/retro-telephone-lamp',
   },
+  productYantarClock: { bg: '/lamps/yantar-clock-lamp', en: '/en/lamps/yantar-clock-lamp' },
   productVilia: {
     bg: '/lamps/vilia-camera-lamp',
     en: '/en/lamps/vilia-camera-lamp',
@@ -213,6 +214,7 @@ const phoneProductSchema = getProductSchema({
     'Handmade retro telephone lamp with a warm Edison LED bulb, created from an authentic vintage rotary phone.',
   category: 'Handmade vintage lighting',
   url: localizedRoutes.productTelephone.bg,
+  availability: 'SoldOut',
 })
 
 const viliaProductSchema = getProductSchema({
@@ -310,17 +312,18 @@ const handmadeDesignMarketEventSchema = {
 }
 
 const instagramProductSeo = [
+  ['productYantarClock', 'Часовник-лампа „Янтарь“', 'Yantar Clock Lamp', 'products/yantar-clock-lamp-01.jpg', 'Handmade vintage clock lamp', false, 120],
   ['productRedTelephoneShade', 'Червен ретро телефон с абажур', 'Red Retro Telephone Lamp with Fabric Shade', 'products/red-telephone-shade-lamp-01.jpg', 'Handmade vintage telephone lamp', false, 110],
   ['productWeimarQuartz', 'Винтидж часовник Weimar Quartz – лампа', 'Vintage Weimar Quartz Clock Lamp', 'products/weimar-quartz-clock-lamp-01.jpg', 'Handmade vintage desk clock lamp', false, 160],
   ['productPink1980sTelephone', 'Розов ретро телефон от 80-те', 'Pink 1980s Rotary Telephone Lamp', 'products/pink-1980s-telephone-lamp-01.jpg', 'Handmade vintage telephone lamp', true],
   ['productCreamRotary', 'Кремав телефон с шайба от 70-те и 80-те години', 'Cream Rotary Telephone Lamp from the 1970s–1980s', 'products/retro-telephone-lamp-instagram-01.jpg', 'Handmade vintage telephone lamp', true],
   ['productRedTa900Box', 'Червен телефон ТА-900 от 1991 г. с оригинална кутия', 'Red TA-900 Telephone Lamp from 1991 with Original Box', 'products/red-ta-900-instagram-01.jpg', 'Handmade vintage telephone lamp', true],
-  ['productRedTa900Second', 'Червен телефон ТА-900 — втора уникална изработка', 'Red TA-900 Telephone Lamp — Second Unique Piece', 'products/red-ta-900-instagram-03.jpg', 'Handmade vintage telephone lamp'],
+  ['productRedTa900Second', 'Червен телефон ТА-900 — втора уникална изработка', 'Red TA-900 Telephone Lamp — Second Unique Piece', 'products/red-ta-900-instagram-03.jpg', 'Handmade vintage telephone lamp', true],
   ['productQuartz5', 'Ретро камера „Кварц 5“', 'Quartz 5 Vintage Movie Camera Lamp', 'products/quartz-5-camera-lamp-01.jpg', 'Handmade vintage camera lamp', true],
   ['productQuartz8mm', 'Ретро видеокамера „Кварц“ 8 мм — лампа', 'Quartz 8 mm Vintage Camera Lamp', 'products/quartz-8mm-camera-lamp-01.jpg', 'Handmade vintage movie camera lamp', false, 130],
   ['productEmeraldT202', 'Черен телефон „Емералд“ T202 — лампа', 'Black Emerald T202 Telephone Lamp', 'products/emerald-t202-telephone-lamp-01.jpg', 'Handmade vintage telephone lamp', false, 75],
   ['productPorst', 'Фотоапарат Porst Compact Reflex OC', 'Porst Compact Reflex OC Camera Lamp', 'products/porst-compact-reflex-oc-lamp-01.jpg', 'Handmade vintage camera lamp'],
-  ['productZenit', 'Фотоапарат Zenit с ретро светкавица', 'Zenit Camera Lamp with Vintage Flash Base', 'products/zenit-camera-lamp-01.jpg', 'Handmade vintage camera lamp'],
+  ['productZenit', 'Фотоапарат Zenit с ретро светкавица', 'Zenit Camera Lamp with Vintage Flash Base', 'products/zenit-camera-lamp-01.jpg', 'Handmade vintage camera lamp', true],
   ['productTulaModel1', 'Шевна машина „Тула“', 'Tula Sewing Machine Lamp', 'products/tula-model-1-sewing-machine-lamp-01.jpg', 'Handmade vintage sewing machine lamp'],
   ['productUnion', 'Шевна машина UNION', 'UNION Sewing Machine Lamp', 'products/union-sewing-machine-lamp-01.jpg', 'Handmade vintage lighting'],
   ['productOrangeTelephone', 'Оранжев ретро телефон', 'Orange Retro Telephone Lamp', 'products/orange-telephone-lamp-01.jpg', 'Handmade vintage telephone lamp', true],
