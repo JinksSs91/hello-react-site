@@ -1417,11 +1417,8 @@ const availableProducts = [
   quartz8mmCameraLamp,
   emeraldT202TelephoneLamp,
   porstCameraLamp,
-  zenitCameraLamp,
-  phoneLamp,
   yellowTelephoneLamp,
   blackWhiteTelephoneLamp,
-  redTa900SecondEditionLamp,
 ].map((product) => ({
   ...product,
   priceEur: {
@@ -1430,11 +1427,8 @@ const availableProducts = [
     'quartz-8mm-camera-lamp': 130,
     'emerald-t202-telephone-lamp': 75,
     'porst-compact-reflex-oc-lamp': 120,
-    'zenit-camera-lamp': 130,
-    'retro-telephone-lamp': 140,
     'yellow-telephone-lamp-1988': 80,
     'black-white-telephone-lamp': 110,
-    'red-ta-900-telephone-lamp-second-edition': 120,
     'yantar-clock-lamp': 120,
   }[product.slug],
 }))
