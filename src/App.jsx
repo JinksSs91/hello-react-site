@@ -1414,21 +1414,11 @@ const availableProducts = [
     featuresBg: ['Автентичен червен телефон с шайба', 'Текстилен абажур', 'Мека топла светлина', 'Ретро настолна лампа'],
     featuresEn: ['Authentic red rotary telephone', 'Fabric lampshade', 'Soft warm light', 'Vintage table lamp'],
   }),
-  weimarQuartzClockLamp,
-  quartz8mmCameraLamp,
-  emeraldT202TelephoneLamp,
-  porstCameraLamp,
-  yellowTelephoneLamp,
   blackWhiteTelephoneLamp,
 ].map((product) => ({
   ...product,
   priceEur: {
     'red-telephone-shade-lamp': 110,
-    'weimar-quartz-clock-lamp': 160,
-    'quartz-8mm-camera-lamp': 130,
-    'emerald-t202-telephone-lamp': 75,
-    'porst-compact-reflex-oc-lamp': 120,
-    'yellow-telephone-lamp-1988': 80,
     'black-white-telephone-lamp': 110,
     'yantar-clock-lamp': 120,
   }[product.slug],
@@ -1750,6 +1740,11 @@ const soldInstagramProducts = [
 )
 
 const soldProducts = [
+  { ...weimarQuartzClockLamp, status: 'sold' },
+  { ...quartz8mmCameraLamp, status: 'sold' },
+  { ...emeraldT202TelephoneLamp, status: 'sold' },
+  { ...porstCameraLamp, status: 'sold' },
+  { ...yellowTelephoneLamp, status: 'sold' },
   { ...zenitCameraLamp, status: 'sold' },
   { ...phoneLamp, status: 'sold' },
   { ...redTa900SecondEditionLamp, status: 'sold' },
