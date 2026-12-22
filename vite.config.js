@@ -312,7 +312,7 @@ const handmadeDesignMarketEventSchema = {
 }
 
 const instagramProductSeo = [
-  ['productYantarClock', 'Часовник-лампа „Янтарь“', 'Yantar Clock Lamp', 'products/yantar-clock-lamp-01.jpg', 'Handmade vintage clock lamp', false, 120],
+  ['productYantarClock', 'Часовник-лампа „Янтарь“', 'Yantar Clock Lamp', 'products/yantar-clock-lamp-01.jpg', 'Handmade vintage clock lamp', true],
   ['productRedTelephoneShade', 'Червен ретро телефон с абажур', 'Red Retro Telephone Lamp with Fabric Shade', 'products/red-telephone-shade-lamp-01.jpg', 'Handmade vintage telephone lamp', false, 110],
   ['productWeimarQuartz', 'Винтидж часовник Weimar Quartz – лампа', 'Vintage Weimar Quartz Clock Lamp', 'products/weimar-quartz-clock-lamp-01.jpg', 'Handmade vintage desk clock lamp', true],
   ['productPink1980sTelephone', 'Розов ретро телефон от 80-те', 'Pink 1980s Rotary Telephone Lamp', 'products/pink-1980s-telephone-lamp-01.jpg', 'Handmade vintage telephone lamp', true],
@@ -330,7 +330,7 @@ const instagramProductSeo = [
   ['productYellowTelephone', 'Жълт телефон от 1988 г.', 'Yellow 1988 Telephone Lamp', 'products/yellow-telephone-lamp-1988-01.jpg', 'Handmade vintage telephone lamp', true],
   ['productWhiteRadio', 'Бяла радиоточка от 1986 г.', 'White 1986 Wired Radio Lamp', 'products/white-radio-point-lamp-1986-01.jpg', 'Handmade vintage radio lamp'],
   ['productBlueRadio', 'Синя винтидж радиоточка', 'Blue Vintage Wired Radio Lamp', 'products/blue-radio-point-lamp-01.jpg', 'Handmade vintage radio lamp'],
-  ['productBlackWhiteTelephone', 'Черно-бял ретро телефон', 'Black and White Retro Telephone Lamp', 'products/black-white-telephone-lamp-main.jpg', 'Handmade vintage telephone lamp'],
+  ['productBlackWhiteTelephone', 'Черно-бял ретро телефон', 'Black and White Retro Telephone Lamp', 'products/black-white-telephone-lamp-main.jpg', 'Handmade vintage telephone lamp', true],
 ]
 
 const soldInstagramProductSeo = [

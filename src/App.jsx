@@ -1387,7 +1387,6 @@ const weimarQuartzClockLamp = createInstagramProduct({
 })
 
 const availableProducts = [
-  yantarClockLamp,
   createInstagramProduct({
     slug: 'red-telephone-shade-lamp',
     category: 'retro-telephones',
@@ -1414,13 +1413,10 @@ const availableProducts = [
     featuresBg: ['Автентичен червен телефон с шайба', 'Текстилен абажур', 'Мека топла светлина', 'Ретро настолна лампа'],
     featuresEn: ['Authentic red rotary telephone', 'Fabric lampshade', 'Soft warm light', 'Vintage table lamp'],
   }),
-  blackWhiteTelephoneLamp,
 ].map((product) => ({
   ...product,
   priceEur: {
     'red-telephone-shade-lamp': 110,
-    'black-white-telephone-lamp': 110,
-    'yantar-clock-lamp': 120,
   }[product.slug],
 }))
 
@@ -1740,6 +1736,8 @@ const soldInstagramProducts = [
 )
 
 const soldProducts = [
+  { ...yantarClockLamp, status: 'sold' },
+  { ...blackWhiteTelephoneLamp, status: 'sold' },
   { ...weimarQuartzClockLamp, status: 'sold' },
   { ...quartz8mmCameraLamp, status: 'sold' },
   { ...emeraldT202TelephoneLamp, status: 'sold' },
